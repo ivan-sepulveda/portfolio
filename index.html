@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ivan | Data Scientist</title>
+  <meta name="description" content="Ivan's portfolio. Data Scientist.">
+  <meta name="theme-color" content="#03060d">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <!-- Stays in place while the sections scroll over it. script.js tucks
+         the globe into the lower left corner between the first section and the
+         second. The picture is shown first, until the real globe has loaded. -->
+    <div class="globe-layer" id="globe-layer" aria-hidden="true">
+      <div class="globe-blend">
+        <picture>
+          <source media="(orientation: portrait)" srcset="images/globe-portrait.webp">
+          <img class="globe-still" id="globe-still" src="images/globe-landscape.webp" alt="" width="1600" height="1600" fetchpriority="high">
+        </picture>
+        <div class="globe" id="globe"></div>
+      </div>
+    </div>
+
+    <section class="section hero">
+      <div class="hero-content">
+        <h1>
+          <span class="line">Hello, I'm <span class="name">Ivan</span>.</span>
+          <span class="line">I'm a Data Scientist.</span>
+        </h1>
+
+        <a class="work-button" id="work-button" href="#work">
+          View my work
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path d="M12 4v16M5 13l7 7 7-7" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <section class="section work" id="work" tabindex="-1">
+      <div class="work-content">
+        <h2>Projects by Industry</h2>
+        <div class="tabs" role="tablist" aria-label="Projects by Industry">
+          <button class="tab" type="button" role="tab" id="tab-travel" aria-controls="panel-travel" aria-selected="true">Travel</button>
+          <button class="tab" type="button" role="tab" id="tab-music" aria-controls="panel-music" aria-selected="false" tabindex="-1">Music</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-travel" aria-labelledby="tab-travel" tabindex="0">
+          <p>Placeholder text for travel projects.</p>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-music" aria-labelledby="tab-music" tabindex="0" hidden>
+          <p>Placeholder text for music projects.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

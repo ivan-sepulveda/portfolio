@@ -1,0 +1,268 @@
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --background: #03060d;
+  --text: #fafafa;
+  --accent: #ff4d5a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+}
+
+:root {
+  --screen: 100vh;
+}
+
+@supports (height: 100svh) {
+  :root {
+    --screen: 100svh;
+  }
+}
+
+/* The mouse passes through the sections, so the globe behind them reacts. */
+.section {
+  position: relative;
+  min-height: var(--screen);
+  pointer-events: none;
+}
+
+/* Sticks to the screen while the sections scroll over it. script.js sets the
+   variables: how far the globe is moved, and how much it is shrunk. */
+.globe-layer {
+  --globe-x: 0px;
+  --globe-y: 0px;
+  --globe-scale: 1;
+  position: sticky;
+  top: 0;
+  height: var(--screen);
+  margin-bottom: calc(-1 * var(--screen));
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse at calc(50% + var(--globe-x)) calc(45% + var(--globe-y)),
+    #0a1630 0%, #050a16 45%, var(--background) 75%
+  );
+}
+
+.globe-blend,
+.globe {
+  position: absolute;
+  inset: 0;
+}
+
+/* Keeps the blending below between the picture and the globe. */
+.globe-blend {
+  isolation: isolate;
+}
+
+/* The globe's size depends only on the height of the screen, so a square
+   picture as tall as the screen lines up with it exactly. */
+.globe-still {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: auto;
+  max-width: none;
+  height: 100%;
+  aspect-ratio: 1;
+  transform: translate(calc(-50% + var(--globe-x)), var(--globe-y)) scale(var(--globe-scale));
+  opacity: 0;
+}
+
+.globe-still.visible {
+  opacity: 1;
+  transition: opacity 2.2s cubic-bezier(0.3, 0, 0.5, 1);
+}
+
+/* The handover. "plus-lighter" adds the two layers up, so the globe does not
+   dim halfway. The time must match HANDOVER_MS in script.js. */
+.globe-still.replaced {
+  transition: opacity 0.9s linear;
+}
+
+.globe {
+  opacity: 0;
+  mix-blend-mode: plus-lighter;
+  pointer-events: none;
+}
+
+.globe.live {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 0.9s linear;
+}
+
+.tucked .globe.live {
+  pointer-events: none;
+}
+
+/* The name of the country under the mouse. globe.gl wraps it in its own box,
+   which is made invisible here. */
+.globe .float-tooltip-kap {
+  padding: 0;
+  background: none;
+}
+
+.country-name {
+  padding: 8px 10px;
+  border: 1px solid #1f2d4d;
+  border-radius: 8px;
+  background: rgba(5, 12, 26, 0.95);
+  color: #dbe4f3;
+  font: 600 0.8125rem "Montserrat", "Helvetica Neue", Arial, sans-serif;
+}
+
+.hero {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.hero-content {
+  text-align: center;
+  text-shadow: 0 0 12px var(--background), 0 0 4px var(--background);
+}
+
+/* Only text here. The space at the bottom keeps the end of it clear of the
+   globe in the corner. */
+.work {
+  display: grid;
+  place-items: start center; /* so that the tabs stay put when the text changes */
+  padding: calc(0.28 * var(--screen)) 24px 160px;
+}
+
+.work:focus {
+  outline: none;
+}
+
+.work-content {
+  max-width: 1100px;
+  text-align: center;
+  pointer-events: auto;
+}
+
+h2 {
+  margin: 0 0 24px;
+  font-size: clamp(1.75rem, 3.2vw, 3.5rem);
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: clamp(32px, 4vw, 64px);
+}
+
+.tab {
+  padding: 8px 4px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: #a3aec4;
+  font: inherit;
+  font-size: clamp(1.375rem, 2vw, 1.875rem);
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.tab[aria-selected="true"] {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+@media (hover: hover) {
+  .tab:hover {
+    color: var(--text);
+  }
+}
+
+.tab:focus-visible,
+.tab-panel:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 4px;
+}
+
+.tab-panel {
+  margin-top: 32px;
+  font-size: clamp(1.125rem, 1.4vw, 1.375rem);
+  line-height: 1.6;
+}
+
+.tab-panel p {
+  margin: 0;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: clamp(1.875rem, 4.05vw, 4.5rem);
+  font-weight: 300;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.line {
+  display: block;
+}
+
+.name {
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.work-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 32px;
+  border: 2px solid var(--accent);
+  border-radius: 2px;
+  background: rgba(3, 6, 13, 0.6);
+  color: var(--accent);
+  font: inherit;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.25;
+  text-decoration: none;
+  text-shadow: none;
+  pointer-events: auto;
+  transition: transform 0.2s;
+}
+
+.work-button svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.work-button:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 4px;
+}
+
+@media (hover: hover) {
+  .work-button:hover {
+    transform: translateY(-2px);
+  }
+}
+
+@media (max-width: 600px) {
+  .work-button {
+    padding: 8px 24px;
+    font-size: 1.25rem;
+  }
+}
