@@ -207,6 +207,120 @@ h2 {
   margin: 0;
 }
 
+.projects {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.projects li + li {
+  margin-top: 32px;
+}
+
+.projects h3 {
+  margin: 0 0 4px;
+  font-size: inherit;
+  font-weight: 500;
+}
+
+.projects p {
+  max-width: 24em;
+  margin: 0 auto;
+  color: #a3aec4;
+  font-size: clamp(1rem, 1.2vw, 1.1875rem);
+  text-wrap: balance;
+}
+
+.built-with {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 4px;
+  color: #a3aec4;
+  font-size: clamp(1rem, 1.2vw, 1.1875rem);
+}
+
+.tool {
+  position: relative;
+  display: flex;
+  padding: 4px 6px;
+}
+
+.tool svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+/* The name appears above the icon on hover, tap or keyboard focus. */
+.tool-name {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: var(--text);
+  color: var(--background);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.tool:hover,
+.tool:focus {
+  color: var(--text);
+}
+
+.tool:hover .tool-name,
+.tool:focus .tool-name {
+  opacity: 1;
+}
+
+.tool:focus {
+  outline: none;
+}
+
+.tool:focus-visible {
+  outline: 2px solid var(--text);
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  color: var(--text);
+  font-size: clamp(1rem, 1.2vw, 1.1875rem);
+  text-decoration: none;
+}
+
+.project-link svg {
+  width: 1.25em;
+  height: 1.25em;
+  fill: currentColor;
+}
+
+@media (hover: hover) {
+  .project-link:hover {
+    color: var(--accent);
+  }
+}
+
+.project-link:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
 h1 {
   margin: 0 0 24px;
   font-size: clamp(1.875rem, 4.05vw, 4.5rem);
@@ -264,5 +378,12 @@ h1 {
   .work-button {
     padding: 8px 24px;
     font-size: 1.25rem;
+  }
+}
+
+/* Short phone screens: start higher so the projects clear the corner globe. */
+@media (max-width: 600px) and (max-height: 760px) {
+  .work {
+    padding-top: calc(0.1 * var(--screen));
   }
 }
