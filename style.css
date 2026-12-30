@@ -321,6 +321,35 @@ h2 {
   outline-offset: 2px;
 }
 
+/* Quiet on purpose. Sits in the empty space at the end of the last section. */
+.site-footer {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  height: 64px;
+  margin-top: -64px;
+  padding: 0 24px;
+  font-size: 0.75rem;
+}
+
+.site-footer a {
+  align-self: center;
+  padding: 6px 0;
+  color: #7f90b2;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--text);
+}
+
+.site-footer a:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 4px;
+}
+
 h1 {
   margin: 0 0 24px;
   font-size: clamp(1.875rem, 4.05vw, 4.5rem);
@@ -378,6 +407,13 @@ h1 {
   .work-button {
     padding: 8px 24px;
     font-size: 1.25rem;
+  }
+}
+
+/* On phones the links move to the right, clear of the globe in the corner. */
+@media (max-width: 600px) {
+  .site-footer {
+    justify-content: flex-end;
   }
 }
 

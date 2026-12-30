@@ -1,0 +1,81 @@
+/* The Terms of Service and Privacy Policy pages. */
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  background: #03060d;
+  color: #dbe4f3;
+  font: 1.0625rem/1.65 "Montserrat", "Helvetica Neue", Arial, sans-serif;
+}
+
+header,
+main,
+footer {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1,
+h2 {
+  color: #fafafa;
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.875rem, 5vw, 2.75rem);
+  font-weight: 300;
+}
+
+h2 {
+  margin: 2.25rem 0 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+p,
+ul {
+  margin: 0 0 1rem;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+.date {
+  color: #a3aec4;
+}
+
+/* Kept easy to notice on purpose. */
+.notice {
+  padding: 16px 20px;
+  border-left: 3px solid #ff4d5a;
+  background: #0b1324;
+  font-weight: 600;
+}
+
+a {
+  color: #ff7a84;
+}
+
+a:hover {
+  color: #fafafa;
+}
+
+a:focus-visible {
+  outline: 2px solid #fafafa;
+  outline-offset: 4px;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding-bottom: 48px;
+}
