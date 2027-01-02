@@ -955,7 +955,7 @@
     {"title": "The Enigma of Kaspar Hauser", "year": 1974, "director": "Werner Herzog", "countries": ["DEU"], "letterboxd": "the-enigma-of-kaspar-hauser"},
     {"title": "Aguirre, the Wrath of God", "year": 1972, "director": "Werner Herzog", "countries": ["DEU"], "letterboxd": "aguirre-the-wrath-of-god"}
   ]},
-  {"id": "wong-kar-wai", "name": "Wong Kar-wai Favorites", "films": [
+  {"id": "wong-kar-wai", "name": "Wong Kar-Wai Favorites", "films": [
     {"title": "Breathless", "year": 1960, "director": "Jean-Luc Godard", "countries": ["FRA"], "letterboxd": "breathless"},
     {"title": "Vertigo", "year": 1958, "director": "Alfred Hitchcock", "countries": ["USA"], "letterboxd": "vertigo"},
     {"title": "Spring in a Small Town", "year": 1948, "director": "Fei Mu", "countries": ["CHN"], "letterboxd": "spring-in-a-small-town"},
@@ -1129,5 +1129,17 @@
     {"title": "Zodiac", "year": 2007, "director": "David Fincher", "countries": ["USA"], "letterboxd": "zodiac"},
     {"title": "Mad Max: Fury Road", "year": 2015, "director": "George Miller", "countries": ["AUS", "USA"], "letterboxd": "mad-max-fury-road"},
     {"title": "Happy as Lazzaro", "year": 2018, "director": "Alice Rohrwacher", "countries": ["ITA", "CHE", "FRA", "DEU"], "letterboxd": "happy-as-lazzaro"}
+  ]},
+  {"id": "edward-yang", "name": "Edward Yang Favorites", "films": [
+    {"title": "Aguirre, the Wrath of God", "year": 1972, "director": "Werner Herzog", "countries": ["DEU"], "letterboxd": "aguirre-the-wrath-of-god"},
+    {"title": "L'Argent", "year": 1983, "director": "Robert Bresson", "countries": ["FRA"], "letterboxd": "largent-1983"},
+    {"title": "Blue Velvet", "year": 1986, "director": "David Lynch", "countries": ["USA"], "letterboxd": "blue-velvet"},
+    {"title": "A Clockwork Orange", "year": 1971, "director": "Stanley Kubrick", "countries": ["GBR", "USA"], "letterboxd": "a-clockwork-orange"},
+    {"title": "8½", "year": 1963, "director": "Federico Fellini", "countries": ["ITA", "FRA"], "letterboxd": "8-half"},
+    {"title": "Floating Clouds", "year": 1955, "director": "Mikio Naruse", "countries": ["JPN"], "letterboxd": "floating-clouds"},
+    {"title": "Harakiri", "year": 1962, "director": "Masaki Kobayashi", "countries": ["JPN"], "letterboxd": "harakiri"},
+    {"title": "Manhattan", "year": 1979, "director": "Woody Allen", "countries": ["USA"], "letterboxd": "manhattan"},
+    {"title": "Mon oncle d'Amérique", "year": 1980, "director": "Alain Resnais", "countries": ["FRA"], "letterboxd": "my-american-uncle", "aka": "My American Uncle"},
+    {"title": "Nostalghia", "year": 1983, "director": "Andrei Tarkovsky", "countries": ["ITA", "RUS"], "letterboxd": "nostalgia-1983", "aka": "Nostalgia"}
   ]}
 ]}
