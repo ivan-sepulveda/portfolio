@@ -1087,5 +1087,35 @@
     {"title": "Ghosts of Girlfriends Past", "year": 2009, "director": "Mark Waters", "countries": ["USA"], "letterboxd": "ghosts-of-girlfriends-past"},
     {"title": "You've Got Mail", "year": 1998, "director": "Nora Ephron", "countries": ["USA"], "letterboxd": "youve-got-mail"},
     {"title": "The Blade", "year": 1995, "director": "Tsui Hark", "countries": ["HKG", "TWN"], "letterboxd": "the-blade"}
+  ]},
+  {"id": "rohmer", "name": "Rohmer Favorites", "films": [
+    {"title": "True Heart Susie", "year": 1919, "director": "D. W. Griffith", "countries": ["USA"], "letterboxd": "true-heart-susie"},
+    {"title": "The General", "year": 1926, "director": "Buster Keaton and Clyde Bruckman", "countries": ["USA"], "letterboxd": "the-general"},
+    {"title": "Sunrise: A Song of Two Humans", "year": 1927, "director": "F. W. Murnau", "countries": ["USA"], "letterboxd": "sunrise-a-song-of-two-humans"},
+    {"title": "The Rules of the Game", "year": 1939, "director": "Jean Renoir", "countries": ["FRA"], "letterboxd": "the-rules-of-the-game"},
+    {"title": "Ivan the Terrible, Part I", "year": 1944, "director": "Sergei Eisenstein", "countries": ["RUS"], "letterboxd": "ivan-the-terrible-part-i"},
+    {"title": "Journey to Italy", "year": 1954, "director": "Roberto Rossellini", "countries": ["ITA", "FRA"], "letterboxd": "journey-to-italy"},
+    {"title": "Red River", "year": 1948, "director": "Howard Hawks", "countries": ["USA"], "letterboxd": "red-river"},
+    {"title": "Vertigo", "year": 1958, "director": "Alfred Hitchcock", "countries": ["USA"], "letterboxd": "vertigo"},
+    {"title": "Pickpocket", "year": 1959, "director": "Robert Bresson", "countries": ["FRA"], "letterboxd": "pickpocket"},
+    {"title": "The Human Pyramid", "year": 1961, "director": "Jean Rouch", "countries": ["FRA"], "letterboxd": "the-human-pyramid"}
+  ]},
+  {"id": "godard", "name": "Godard Favorites", "films": [
+    {"title": "Le Plaisir", "year": 1952, "director": "Max Ophüls", "countries": ["FRA"], "letterboxd": "le-plaisir"},
+    {"title": "The Human Pyramid", "year": 1961, "director": "Jean Rouch", "countries": ["FRA"], "letterboxd": "the-human-pyramid"},
+    {"title": "Testament of Orpheus", "year": 1960, "director": "Jean Cocteau", "countries": ["FRA"], "letterboxd": "testament-of-orpheus"},
+    {"title": "Le testament du docteur Cordelier", "year": 1959, "director": "Jean Renoir", "countries": ["FRA"], "letterboxd": "the-doctors-horrible-experiment", "aka": "The Doctor's Horrible Experiment"},
+    {"title": "Pickpocket", "year": 1959, "director": "Robert Bresson", "countries": ["FRA"], "letterboxd": "pickpocket"},
+    {"title": "Les Godelureaux", "year": 1961, "director": "Claude Chabrol", "countries": ["FRA", "ITA"], "letterboxd": "wise-guys-1961", "aka": "Wise Guys"},
+    {"title": "Scarface", "year": 1932, "director": "Howard Hawks", "countries": ["USA"], "letterboxd": "scarface"},
+    {"title": "The Great Dictator", "year": 1940, "director": "Charlie Chaplin", "countries": ["USA"], "letterboxd": "the-great-dictator"},
+    {"title": "Vertigo", "year": 1958, "director": "Alfred Hitchcock", "countries": ["USA"], "letterboxd": "vertigo"},
+    {"title": "The Searchers", "year": 1956, "director": "John Ford", "countries": ["USA"], "letterboxd": "the-searchers"},
+    {"title": "Singin' in the Rain", "year": 1952, "director": "Gene Kelly and Stanley Donen", "countries": ["USA"], "letterboxd": "singin-in-the-rain"},
+    {"title": "The Lady from Shanghai", "year": 1947, "director": "Orson Welles", "countries": ["USA"], "letterboxd": "the-lady-from-shanghai"},
+    {"title": "Bigger Than Life", "year": 1956, "director": "Nicholas Ray", "countries": ["USA"], "letterboxd": "bigger-than-life"},
+    {"title": "Angel Face", "year": 1953, "director": "Otto Preminger", "countries": ["USA"], "letterboxd": "angel-face"},
+    {"title": "To Be or Not to Be", "year": 1942, "director": "Ernst Lubitsch", "countries": ["USA"], "letterboxd": "to-be-or-not-to-be"},
+    {"title": "Dishonored", "year": 1931, "director": "Josef von Sternberg", "countries": ["USA"], "letterboxd": "dishonored"}
   ]}
 ]}
