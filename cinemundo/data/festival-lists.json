@@ -954,5 +954,15 @@
     {"title": "The American Friend", "year": 1977, "director": "Wim Wenders", "countries": ["DEU", "FRA"], "letterboxd": "the-american-friend"},
     {"title": "The Enigma of Kaspar Hauser", "year": 1974, "director": "Werner Herzog", "countries": ["DEU"], "letterboxd": "the-enigma-of-kaspar-hauser"},
     {"title": "Aguirre, the Wrath of God", "year": 1972, "director": "Werner Herzog", "countries": ["DEU"], "letterboxd": "aguirre-the-wrath-of-god"}
+  ]},
+  {"id": "wong-kar-wai", "name": "Wong Kar-wai Favorites", "films": [
+    {"title": "Breathless", "year": 1960, "director": "Jean-Luc Godard", "countries": ["FRA"], "letterboxd": "breathless"},
+    {"title": "Vertigo", "year": 1958, "director": "Alfred Hitchcock", "countries": ["USA"], "letterboxd": "vertigo"},
+    {"title": "Spring in a Small Town", "year": 1948, "director": "Fei Mu", "countries": ["CHN"], "letterboxd": "spring-in-a-small-town"},
+    {"title": "The End of Summer", "year": 1961, "director": "Yasujirō Ozu", "countries": ["JPN"], "letterboxd": "the-end-of-summer"},
+    {"title": "Brief Encounter", "year": 1945, "director": "David Lean", "countries": ["GBR"], "letterboxd": "brief-encounter"},
+    {"title": "Mean Streets", "year": 1973, "director": "Martin Scorsese", "countries": ["USA"], "letterboxd": "mean-streets"},
+    {"title": "The Thief of Bagdad", "year": 1940, "director": "Ludwig Berger, Michael Powell and Tim Whelan", "countries": ["GBR"], "letterboxd": "the-thief-of-bagdad-1940"},
+    {"title": "Dial M for Murder", "year": 1954, "director": "Alfred Hitchcock", "countries": ["USA"], "letterboxd": "dial-m-for-murder"}
   ]}
 ]}
