@@ -1117,5 +1117,17 @@
     {"title": "Angel Face", "year": 1953, "director": "Otto Preminger", "countries": ["USA"], "letterboxd": "angel-face"},
     {"title": "To Be or Not to Be", "year": 1942, "director": "Ernst Lubitsch", "countries": ["USA"], "letterboxd": "to-be-or-not-to-be"},
     {"title": "Dishonored", "year": 1931, "director": "Josef von Sternberg", "countries": ["USA"], "letterboxd": "dishonored"}
+  ]},
+  {"id": "bong", "name": "Bong Joon-Ho Favorites", "films": [
+    {"title": "Psycho", "year": 1960, "director": "Alfred Hitchcock", "countries": ["USA"], "letterboxd": "psycho"},
+    {"title": "The Housemaid", "year": 1960, "director": "Kim Ki-young", "countries": ["KOR"], "letterboxd": "the-housemaid"},
+    {"title": "Rocco and His Brothers", "year": 1960, "director": "Luchino Visconti", "countries": ["ITA", "FRA"], "letterboxd": "rocco-and-his-brothers"},
+    {"title": "Vengeance Is Mine", "year": 1979, "director": "Shohei Imamura", "countries": ["JPN"], "letterboxd": "vengeance-is-mine"},
+    {"title": "Raging Bull", "year": 1980, "director": "Martin Scorsese", "countries": ["USA"], "letterboxd": "raging-bull"},
+    {"title": "A City of Sadness", "year": 1989, "director": "Hou Hsiao-hsien", "countries": ["TWN"], "letterboxd": "a-city-of-sadness"},
+    {"title": "Cure", "year": 1997, "director": "Kiyoshi Kurosawa", "countries": ["JPN"], "letterboxd": "cure"},
+    {"title": "Zodiac", "year": 2007, "director": "David Fincher", "countries": ["USA"], "letterboxd": "zodiac"},
+    {"title": "Mad Max: Fury Road", "year": 2015, "director": "George Miller", "countries": ["AUS", "USA"], "letterboxd": "mad-max-fury-road"},
+    {"title": "Happy as Lazzaro", "year": 2018, "director": "Alice Rohrwacher", "countries": ["ITA", "CHE", "FRA", "DEU"], "letterboxd": "happy-as-lazzaro"}
   ]}
 ]}
